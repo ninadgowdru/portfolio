@@ -1,0 +1,6 @@
+Contact: mailto:ninadgowda777@gmail.com
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://ninadgowdru.github.io/portfolio/.well-known/security.txt
+Acknowledgments: https://ninadgowdru.github.io/portfolio/bugbounty
+Hiring: https://ninadgowdru.github.io/portfolio/#hire
