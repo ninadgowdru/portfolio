@@ -16,6 +16,7 @@ import CodingStatusModal from '../components/CodingStatusModal';
 import GithubActivityGrid from '../components/GithubActivityGrid';
 import ExperienceSection from '../components/ExperienceSection';
 import HomeProjectsSection from '../components/HomeProjectsSection';
+import BugBountySection from '../components/BugBountySection';
 import ContributionsSection from '../components/ContributionsSection';
 import WhyHireMeSection from '../components/WhyHireMeSection';
 import HireTerminalForm from '../components/HireTerminalForm';
@@ -187,6 +188,9 @@ export default function HomePage({ onNavigate, onShowToast }) {
 
       {/* $ cat projects.md */}
       <HomeProjectsSection onNavigateToProjects={() => onNavigate('projects')} />
+
+      {/* $ cat bug-bounty.md */}
+      <BugBountySection onNavigateToBugBounty={() => onNavigate('bugbounty')} />
 
       {/* $ cat contributions.md */}
       <ContributionsSection

@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
 import ProjectsPage from './pages/ProjectsPage';
+import BugBountyPage from './pages/BugBountyPage';
 import ExperiencePage from './pages/ExperiencePage';
 import BlogPage from './pages/BlogPage';
 import GearsPage from './pages/GearsPage';
@@ -16,17 +17,17 @@ export default function App() {
 
   useEffect(() => {
     const syncRouteFromUrl = () => {
-      // Check hash first (e.g., #projects, #experience)
+      // Check hash first (e.g., #projects, #bugbounty, #experience)
       const hash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
-      if (['projects', 'experience', 'blog', 'gears'].includes(hash)) {
+      if (['projects', 'bugbounty', 'experience', 'blog', 'gears'].includes(hash)) {
         setRoute(hash);
         return;
       }
 
-      // Check pathname (e.g. /projects or /portfolio/projects)
+      // Check pathname (e.g. /projects or /portfolio/bugbounty)
       const segments = window.location.pathname.split('/').filter(Boolean);
       const last = segments[segments.length - 1]?.toLowerCase();
-      if (['projects', 'experience', 'blog', 'gears'].includes(last)) {
+      if (['projects', 'bugbounty', 'experience', 'blog', 'gears'].includes(last)) {
         setRoute(last);
       } else {
         setRoute('home');
@@ -100,6 +101,8 @@ export default function App() {
         navigateTo('blog');
       } else if (e.key === '5' || e.key === 'g') {
         navigateTo('gears');
+      } else if (e.key === '6') {
+        navigateTo('bugbounty');
       } else if (e.key === 't') {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
@@ -128,6 +131,7 @@ export default function App() {
       {/* Active Page View */}
       {route === 'home' && <HomePage onNavigate={navigateTo} onShowToast={showToast} />}
       {route === 'projects' && <ProjectsPage onNavigate={navigateTo} />}
+      {route === 'bugbounty' && <BugBountyPage onNavigate={navigateTo} />}
       {route === 'experience' && <ExperiencePage onNavigate={navigateTo} />}
       {route === 'blog' && <BlogPage onNavigate={navigateTo} />}
       {route === 'gears' && <GearsPage onNavigate={navigateTo} />}

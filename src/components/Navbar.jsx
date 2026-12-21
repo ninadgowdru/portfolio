@@ -5,6 +5,7 @@ import { terminalAudio } from '../utils/audio';
 export default function Navbar({ currentRoute, onNavigate, onOpenCommandPalette }) {
   const navItems = [
     { id: 'projects', label: 'projects', path: '/projects' },
+    { id: 'bugbounty', label: 'bug bounty', path: '/bugbounty' },
     { id: 'blog', label: 'blog', path: '/blog' },
     { id: 'gears', label: 'gears', path: '/gears' }
   ];

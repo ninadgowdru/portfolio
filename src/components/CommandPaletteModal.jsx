@@ -43,6 +43,14 @@ export default function CommandPaletteModal({
       action: () => onNavigate('projects')
     },
     {
+      id: 'bugbounty',
+      label: 'goto bug bounty & proofs',
+      shortcut: '6',
+      description: 'Browse all 20 verified HoF, bounty & certificate proofs',
+      icon: <ShieldAlert size={14} />,
+      action: () => onNavigate('bugbounty')
+    },
+    {
       id: 'experience',
       label: 'goto experience',
       shortcut: '3',
