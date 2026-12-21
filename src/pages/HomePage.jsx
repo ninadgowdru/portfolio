@@ -23,7 +23,7 @@ import HireTerminalForm from '../components/HireTerminalForm';
 import { profile } from '../data/profile';
 import { goals2027 } from '../data/goals2027';
 
-export default function HomePage({ onNavigate, onShowToast }) {
+export default function HomePage({ onNavigate, onShowToast, onOpenCli }) {
   const [activeModal, setActiveModal] = useState(null); // 'summary' | 'coding' | null
 
   const getTechIcon = (iconName) => {
@@ -68,6 +68,7 @@ export default function HomePage({ onNavigate, onShowToast }) {
         <ParticlePortrait
           onOpenSummary={() => setActiveModal('summary')}
           onOpenCoding={() => setActiveModal('coding')}
+          onOpenCli={onOpenCli}
         />
 
         <div className="profile-console__copy">
@@ -155,7 +156,7 @@ export default function HomePage({ onNavigate, onShowToast }) {
           <div className="profile-actions">
             <a
               href={profile.resumePdf}
-              download="Ninad_S_P_Resume.pdf"
+              download="Ninad_Resume.pdf"
               target="_blank"
               rel="noreferrer"
             >
@@ -193,10 +194,9 @@ export default function HomePage({ onNavigate, onShowToast }) {
       {/* $ cat bug-bounty.md */}
       <BugBountySection onNavigateToBugBounty={() => onNavigate('bugbounty')} />
 
-      {/* $ cat contributions.md */}
+      {/* $ cat open-source.md */}
       <ContributionsSection
         onNavigateToProjects={() => onNavigate('projects')}
-        onNavigateToExperience={() => onNavigate('experience')}
       />
 
       {/* Compact link to dedicated /goals route */}

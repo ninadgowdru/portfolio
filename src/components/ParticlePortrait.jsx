@@ -1,7 +1,7 @@
 import React, { useRef, useEffect } from 'react';
 import luffyAvatarSrc from '../assets/ninad_avatar.png';
 
-export default function ParticlePortrait({ onOpenSummary, onOpenCoding }) {
+export default function ParticlePortrait({ onOpenSummary, onOpenCoding, onOpenCli }) {
   const canvasRef = useRef(null);
 
   useEffect(() => {
@@ -195,6 +195,16 @@ export default function ParticlePortrait({ onOpenSummary, onOpenCoding }) {
         >
           coding
         </button>
+        {onOpenCli && (
+          <button
+            type="button"
+            title="Open interactive terminal shell (press `)"
+            onClick={onOpenCli}
+            style={{ color: 'var(--term-green)' }}
+          >
+            &gt;_ cli
+          </button>
+        )}
       </div>
     </div>
   );

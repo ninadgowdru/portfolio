@@ -9,12 +9,14 @@ import BlogPage from './pages/BlogPage';
 import GearsPage from './pages/GearsPage';
 import Goals2027Page from './pages/Goals2027Page';
 import CommandPaletteModal from './components/CommandPaletteModal';
+import TerminalShellModal from './components/TerminalShellModal';
 import { terminalAudio } from './utils/audio';
 
 export default function App() {
   const [route, setRoute] = useState('home');
   const [toastMessage, setToastMessage] = useState(null);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
+  const [isCliOpen, setIsCliOpen] = useState(false);
 
   useEffect(() => {
     const syncRouteFromUrl = () => {
@@ -91,6 +93,13 @@ export default function App() {
         return;
       }
 
+      if (e.key === '`') {
+        e.preventDefault();
+        setIsCliOpen((prev) => !prev);
+        terminalAudio.playClick();
+        return;
+      }
+
       // Single-key routing shortcuts
       if (e.key === '1' || e.key === 'h') {
         navigateTo('home');
@@ -132,7 +141,13 @@ export default function App() {
       />
 
       {/* Active Page View */}
-      {route === 'home' && <HomePage onNavigate={navigateTo} onShowToast={showToast} />}
+      {route === 'home' && (
+        <HomePage
+          onNavigate={navigateTo}
+          onShowToast={showToast}
+          onOpenCli={() => setIsCliOpen(true)}
+        />
+      )}
       {route === 'projects' && <ProjectsPage onNavigate={navigateTo} />}
       {route === 'bugbounty' && <BugBountyPage onNavigate={navigateTo} />}
       {route === 'experience' && <ExperiencePage onNavigate={navigateTo} />}
@@ -143,6 +158,7 @@ export default function App() {
       {/* Persistent Footer */}
       <Footer
         onOpenCommandPalette={() => setIsPaletteOpen(true)}
+        onOpenCli={() => setIsCliOpen(true)}
         onShowToast={showToast}
       />
 
@@ -150,6 +166,15 @@ export default function App() {
       <CommandPaletteModal
         isOpen={isPaletteOpen}
         onClose={() => setIsPaletteOpen(false)}
+        onNavigate={navigateTo}
+        onOpenCli={() => setIsCliOpen(true)}
+        onShowToast={showToast}
+      />
+
+      {/* Interactive Terminal Shell Modal */}
+      <TerminalShellModal
+        isOpen={isCliOpen}
+        onClose={() => setIsCliOpen(false)}
         onNavigate={navigateTo}
         onShowToast={showToast}
       />

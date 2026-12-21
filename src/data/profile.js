@@ -9,8 +9,8 @@ export const profile = {
   availabilityTitle: "Available for full-time and high-impact security roles",
   github: "https://github.com/ninadgowdru",
   linkedin: "https://www.linkedin.com/in/ninad-gowda-0446522a6/",
-  resumePdf: "/Ninad_S_P_Resume.pdf",
-  lead: "I'm an Application Security Engineer and Bug Bounty Researcher who has identified and responsibly disclosed vulnerabilities across 20+ organizations, including NASA, Microsoft, J.P. Morgan, and Ferrari. I focus on offensive web/API testing, LLM security guardrails, and building automated security defenses.",
+  resumePdf: "./Ninad_Resume.pdf",
+  lead: "I'm an Application Security Engineer, Penetration Tester at TTG Cyber, and Bug Bounty Researcher who has identified and responsibly disclosed vulnerabilities across 20+ organizations, including NASA, Microsoft, J.P. Morgan, and Ferrari. I focus on offensive web/API testing, LLM security guardrails, and building automated security defenses.",
   currentlyBuilding: {
     label: "▸ building",
     name: "CortexShield AI",
@@ -35,9 +35,9 @@ export const profile = {
     title: "the short version",
     description: "Application Security Engineer & offensive researcher with a track record of identifying critical vulnerabilities across Fortune 500 and government infrastructure, paired with engineering AI threat defenses.",
     stats: [
-      { label: "focus", value: "AppSec, API & AI Security" },
+      { label: "role", value: "Pentester @ TTG Cyber & Bug Bounty" },
       { label: "proof", value: "NASA & 20+ Global Halls of Fame" },
-      { label: "base", value: "Bengaluru, India / Remote" },
+      { label: "oss", value: "FLARE (4 Merged PRs) · Security Tools" },
       { label: "education", value: "B.E. CSE (IoT, Cyber & Blockchain)" }
     ]
   },

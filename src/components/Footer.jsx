@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Volume2, VolumeX, Terminal } from 'lucide-react';
 import { terminalAudio } from '../utils/audio';
 
-export default function Footer({ onOpenCommandPalette, onShowToast }) {
+export default function Footer({ onOpenCommandPalette, onOpenCli, onShowToast }) {
   const [timeStr, setTimeStr] = useState('');
   const [soundOn, setSoundOn] = useState(terminalAudio.isEnabled());
 
@@ -49,7 +49,29 @@ export default function Footer({ onOpenCommandPalette, onShowToast }) {
         <span style={{ color: 'var(--term-muted)' }}>bengaluru, in</span>
       </div>
 
-      <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
+        {onOpenCli && (
+          <>
+            <button
+              type="button"
+              onClick={onOpenCli}
+              title="Open interactive terminal shell (shortcut: `)"
+              style={{
+                background: 'none',
+                border: 'none',
+                color: 'var(--term-mint)',
+                cursor: 'pointer',
+                fontSize: 10.5,
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 4
+              }}
+            >
+              <span>&gt;_ cli</span>
+            </button>
+            <span style={{ color: 'var(--term-dim)' }}>|</span>
+          </>
+        )}
         <button
           type="button"
           onClick={onOpenCommandPalette}

@@ -1,12 +1,29 @@
 export const experiences = [
   {
+    id: "ttg-cyber",
+    role: "Penetration Tester",
+    organization: "TTG Cyber (Through The Gate Cyber)",
+    location: "Canada-based Startup (Remote)",
+    period: "Oct 2026 — Present",
+    tag: "active",
+    tone: "green",
+    summary: "Performing web application and API penetration testing following OWASP methodology and Top 10.",
+    description: "Conducting structured offensive security assessments across client web applications and API architectures.",
+    responsibilities: [
+      "Perform penetration testing of web applications and APIs following OWASP testing methodology and the OWASP Top 10.",
+      "Identify, validate, and exploit structural security vulnerabilities across authentication, authorization, and business logic flows.",
+      "Deliver clear, actionable remediation guidance and verify fixes with engineering teams."
+    ],
+    skills: ["Web App Pentesting", "API Security", "OWASP Top 10", "Burp Suite", "Vulnerability Validation"]
+  },
+  {
     id: "bugcrowd",
     role: "Freelance AppSec Researcher / Bug Bounty Hunter",
     organization: "Bugcrowd",
     location: "Remote",
     period: "2024 — Present",
     tag: "active",
-    tone: "green",
+    tone: "amber",
     summary: "Identified and responsibly disclosed vulnerabilities to Microsoft, NASA, J.P. Morgan, Ferrari, Nokia, IBM, and more.",
     description: "Conducting in-depth offensive security research across complex enterprise attack surfaces, API endpoints, and cloud deployments.",
     responsibilities: [

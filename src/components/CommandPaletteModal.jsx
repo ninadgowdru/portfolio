@@ -19,6 +19,7 @@ export default function CommandPaletteModal({
   isOpen,
   onClose,
   onNavigate,
+  onOpenCli,
   onShowToast
 }) {
   const [query, setQuery] = useState('');
@@ -83,14 +84,24 @@ export default function CommandPaletteModal({
       action: () => onNavigate('goals')
     },
     {
+      id: 'cli-shell',
+      label: 'open interactive cli shell',
+      shortcut: '`',
+      description: 'Launch ninad@appsec terminal shell (whoami, neofetch, ls proofs)',
+      icon: <Terminal size={14} />,
+      action: () => {
+        if (onOpenCli) onOpenCli();
+      }
+    },
+    {
       id: 'resume',
       label: 'download resume.pdf',
       shortcut: 'r',
       description: 'Open & download official Ninad S P resume',
       icon: <FileText size={14} />,
       action: () => {
-        window.open('./Ninad_S_P_Resume.pdf', '_blank');
-        if (onShowToast) onShowToast('Opening resume PDF...');
+        window.open('./Ninad_Resume.pdf', '_blank');
+        if (onShowToast) onShowToast('Opening Ninad_Resume.pdf...');
       }
     },
     {

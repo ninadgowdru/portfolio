@@ -1,13 +1,32 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { SiGithub } from 'react-icons/si';
 import { projects } from '../data/projects';
 import { getProjectCover } from '../data/projectCovers';
+import { fetchGitHubReposMap } from '../utils/githubApi';
 import ProjectDetailModal from '../components/ProjectDetailModal';
 
 export default function ProjectsPage() {
   const [filter, setFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedProject, setSelectedProject] = useState(null);
+  const [repoMap, setRepoMap] = useState({});
+
+  useEffect(() => {
+    let cancelled = false;
+    fetchGitHubReposMap('ninadgowdru').then((map) => {
+      if (!cancelled && map) setRepoMap(map);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const getStarBadge = (project, fallbackLabel) => {
+    const key = (project.repoName || project.id).toLowerCase();
+    const live = repoMap[key];
+    if (live && live.stars > 0) return `★ ${live.stars} · ${fallbackLabel}`;
+    return fallbackLabel;
+  };
 
   const q = searchQuery.trim().toLowerCase();
 
@@ -178,7 +197,7 @@ export default function ProjectsPage() {
 
                 <span className="project-terminal-card__copy">
                   <strong>{project.name}</strong>
-                  <em>featured</em>
+                  <em>{getStarBadge(project, 'featured')}</em>
                   <small>{project.description}</small>
                   <b>{project.tech.join(' · ')}</b>
                   <span aria-hidden="true">inspect system →</span>
@@ -213,7 +232,7 @@ export default function ProjectsPage() {
 
                 <span className="project-terminal-card__copy">
                   <strong>{project.name}</strong>
-                  <em>{project.category}</em>
+                  <em>{getStarBadge(project, project.category)}</em>
                   <small>{project.description}</small>
                   <b>{project.tech.join(' · ')}</b>
                   <span aria-hidden="true">inspect tool →</span>

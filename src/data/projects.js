@@ -34,9 +34,30 @@ export const projects = [
       "Automated IP & Session Reputation Tracking."
     ],
     tech: ["Python", "Machine Learning", "FastAPI", "Scikit-Learn", "Redis"],
-    githubUrl: "https://github.com/ninadgowdru",
+    githubUrl: "https://github.com/ninadgowdru/ZoroWAF",
+    repoName: "ZoroWAF",
     demoUrl: null,
     metrics: "Automated mitigation for XSS, SQLi, and SSRF",
+    stars: 0
+  },
+  {
+    id: "graphql-exploiter",
+    name: "GraphQL Exploiter",
+    category: "tools",
+    featured: true,
+    tagline: "Cross-Platform GraphQL Security Scanner & Schema Visualizer",
+    description: "Built a cross-platform GraphQL security scanner with a 4-phase automated vulnerability pipeline (introspection bypass, DoS/alias overloading, SQLi/NoSQLi fuzzing) and D3.js force-directed schema visualizer.",
+    fullDescription: "GraphQL Exploiter streamlines offensive testing against complex GraphQL endpoints. Built with Electron, Node.js, and D3.js, it combines automated vulnerability probing across 4 distinct testing phases with an interactive schema graph featuring live type search, one-click recursive query generation, and JSON report export.",
+    architecture: [
+      "4-Phase Security Pipeline: Introspection bypass, DoS/alias overloading, SQLi/NoSQLi fuzzing, and JSON reporting.",
+      "Interactive Schema Visualizer (D3.js): Force-directed GraphQL schema graph with live type search.",
+      "One-Click Recursive Query Generator for rapid endpoint discovery and validation."
+    ],
+    tech: ["Electron", "Node.js", "D3.js", "Axios", "JavaScript"],
+    githubUrl: "https://github.com/ninadgowdru/graphql",
+    repoName: "graphql",
+    demoUrl: null,
+    metrics: "4-phase automated GraphQL vuln pipeline · D3.js visualizer",
     stars: 0
   },
   {
@@ -82,18 +103,19 @@ export const projects = [
     name: "DarkGuard SOC Simulator",
     category: "security",
     featured: false,
-    tagline: "Threat Telemetry & Incident Response Sandbox",
-    description: "Interactive SOC simulation environment for practicing threat detection, telemetry analysis, and incident response under simulated adversarial attacks.",
-    fullDescription: "DarkGuard creates a safe laboratory for testing SIEM rules and incident response playbooks. It generates realistic attack telemetry (privilege escalation, credential dumping, lateral movement) and provides an interactive operator console to investigate and contain simulated intrusions.",
+    tagline: "PyQt5 Threat Telemetry & Incident Response Sandbox",
+    description: "SOC simulator generating benign, suspicious, and malicious JSON security events with a severity-colored PyQt5 dashboard, iptables IP blocking, and PDF report export.",
+    fullDescription: "DarkGuard creates a practical SOC engineering environment. It generates synthetic security events (benign, suspicious, malicious) with user, IP, and reason fields logged as JSON, visualized inside a severity-color-coded PyQt5 auto-refresh dashboard alongside an incident-response module that blocks malicious IPs via iptables and generates PDF reports.",
     architecture: [
-      "Adversary Emulation Engine: Generates realistic MITRE ATT&CK technique logs.",
-      "Log Stream Pipeline: Formats alerts into Syslog and JSON schemas.",
-      "Operator Investigation Console: Command-line interface for alert triage and remediation verification."
+      "Telemetry Generator: Produces benign, suspicious, and malicious security events logged as JSON.",
+      "PyQt5 Live Dashboard: Severity-color-coded event table with automatic real-time refresh.",
+      "Incident-Response Module: Blocks malicious source IPs via iptables and exports PDF incident reports."
     ],
-    tech: ["Python", "SIEM Telemetry", "MITRE ATT&CK", "CLI"],
+    tech: ["Python", "PyQt5", "iptables", "SIEM Telemetry", "PDF Reports"],
     githubUrl: "https://github.com/ninadgowdru/DarkGuard_SOC_Simulator",
+    repoName: "DarkGuard_SOC_Simulator",
     demoUrl: null,
-    metrics: "Simulates 15+ MITRE ATT&CK techniques",
+    metrics: "Real-time PyQt5 triage · iptables blocking · PDF reports",
     stars: 1
   },
   {
