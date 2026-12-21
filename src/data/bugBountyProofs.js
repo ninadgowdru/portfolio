@@ -37,15 +37,15 @@ export const bugBountyProofs = [
     featured: true
   },
   {
-    id: 'readme-3000-bounty',
+    id: 'readme-critical-2fa',
     organization: 'ReadMe',
-    title: 'Critical 2FA Bypass — $3,000 Bounty',
-    category: 'bounties',
-    badge: '$3,000 USD · critical',
+    title: 'Critical 2FA Bypass Vulnerability',
+    category: 'recognitions',
+    badge: 'critical severity',
     date: 'Aug 25, 2026',
-    impact: 'Critical severity · $3,000 payout',
+    impact: 'Critical severity · ReadMe',
     summary:
-      'Assessed as Critical severity for a Two-Factor Authentication (2FA) bypass vulnerability in ReadMe with full video PoC, awarded a $3,000 USD bug bounty.',
+      'Assessed as Critical severity for a Two-Factor Authentication (2FA) bypass vulnerability in ReadMe, validated with a full video proof-of-concept.',
     image: readmeBountyImg,
     featured: true
   },
@@ -76,28 +76,28 @@ export const bugBountyProofs = [
     featured: true
   },
   {
-    id: 'request-800eur-bounty',
+    id: 'request-security-disclosure',
     organization: 'Request Finance',
-    title: '800 EUR Security Disclosure Bounty',
-    category: 'bounties',
-    badge: '€800 EUR bounty',
+    title: 'Validated Security Vulnerability Disclosure',
+    category: 'recognitions',
+    badge: 'validated finding',
     date: 'Sep 14, 2026',
-    impact: '€800 EUR payout',
+    impact: 'Validated impact & PoC',
     summary:
-      'Awarded an 800 EUR bounty after full triage of vulnerability impact, exploitability, and detailed proof-of-concept report quality.',
+      'Assessed and validated by the security team for vulnerability impact, exploitability, and proof-of-concept report quality.',
     image: requestBountyImg,
     featured: false
   },
   {
-    id: 'zora-usdc-bounty',
+    id: 'zora-rpc-disclosure',
     organization: 'Zora',
-    title: '100 USDC Bounty — Exposed RPC Key',
-    category: 'bounties',
-    badge: '100 USDC bounty',
+    title: 'Exposed RPC Key Disclosure',
+    category: 'recognitions',
+    badge: 'remediated',
     date: 'Jul 1, 2026',
-    impact: '100 USDC on Base',
+    impact: 'Zora Security Team',
     summary:
-      'Confirmed responsible disclosure of an exposed RPC key artifact; Zora Security revoked the key, closed access paths, and awarded a 100 USDC bounty.',
+      'Confirmed responsible disclosure of an exposed RPC key artifact; Zora Security revoked the key and closed all access paths.',
     image: zoraBountyImg,
     featured: false
   },
@@ -118,7 +118,7 @@ export const bugBountyProofs = [
     id: 'idealo-swag-letter',
     organization: 'idealo internet GmbH',
     title: 'White Hat Hacker Swag & Official Letter',
-    category: 'bounties',
+    category: 'recognitions',
     badge: 'swag + letter',
     date: 'Feb 7, 2026',
     impact: 'Physical recognition & letter',
