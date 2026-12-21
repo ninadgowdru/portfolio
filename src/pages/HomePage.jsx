@@ -18,6 +18,7 @@ import ExperienceSection from '../components/ExperienceSection';
 import HomeProjectsSection from '../components/HomeProjectsSection';
 import BugBountySection from '../components/BugBountySection';
 import ContributionsSection from '../components/ContributionsSection';
+import Goals2027Section from '../components/Goals2027Section';
 import WhyHireMeSection from '../components/WhyHireMeSection';
 import HireTerminalForm from '../components/HireTerminalForm';
 import { profile } from '../data/profile';
@@ -197,6 +198,9 @@ export default function HomePage({ onNavigate, onShowToast }) {
         onNavigateToProjects={() => onNavigate('projects')}
         onNavigateToExperience={() => onNavigate('experience')}
       />
+
+      {/* $ cat goals-2027.todo */}
+      <Goals2027Section />
 
       {/* $ cat why-hire-me.md */}
       <WhyHireMeSection />

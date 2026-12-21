@@ -103,6 +103,12 @@ export default function App() {
         navigateTo('gears');
       } else if (e.key === '6') {
         navigateTo('bugbounty');
+      } else if (e.key === '7') {
+        navigateTo('home');
+        setTimeout(() => {
+          const el = document.getElementById('goals-2027');
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }, 150);
       } else if (e.key === 't') {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }

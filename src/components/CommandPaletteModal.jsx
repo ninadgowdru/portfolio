@@ -75,6 +75,20 @@ export default function CommandPaletteModal({
       action: () => onNavigate('gears')
     },
     {
+      id: 'goals-2027',
+      label: 'goto goals 2027',
+      shortcut: '7',
+      description: 'Jump to interactive 2027 goals & milestone tracker',
+      icon: <ShieldAlert size={14} />,
+      action: () => {
+        onNavigate('home');
+        setTimeout(() => {
+          const el = document.getElementById('goals-2027');
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }, 150);
+      }
+    },
+    {
       id: 'resume',
       label: 'download resume.pdf',
       shortcut: 'r',
