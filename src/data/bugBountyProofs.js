@@ -39,7 +39,7 @@ export const bugBountyProofs = [
   {
     id: 'readme-3000-bounty',
     organization: 'ReadMe',
-    title: 'Critical 2FA Bypass — $3,000 Bounty',
+    title: 'Critical 2FA Bypass - $3,000 Bounty',
     category: 'bounties',
     badge: '$3,000 USD · critical',
     date: 'Aug 25, 2026',
@@ -91,7 +91,7 @@ export const bugBountyProofs = [
   {
     id: 'zora-usdc-bounty',
     organization: 'Zora',
-    title: '100 USDC Bounty — Exposed RPC Key',
+    title: '100 USDC Bounty - Exposed RPC Key',
     category: 'bounties',
     badge: '100 USDC bounty',
     date: 'Jul 1, 2026',
@@ -136,7 +136,7 @@ export const bugBountyProofs = [
     date: '2025',
     impact: 'IBM Product Security News',
     summary:
-      'Credited on IBM Product Security Incident Response Team (IBM PSIRT News — Disclosures for 2025) for responsible vulnerability reporting.',
+      'Credited on IBM Product Security Incident Response Team (IBM PSIRT News - Disclosures for 2025) for responsible vulnerability reporting.',
     image: ibmPsirtImg,
     featured: false
   },

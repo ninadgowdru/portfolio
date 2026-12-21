@@ -79,7 +79,7 @@ export default function ProofLightboxModal({
               )}
             </p>
             <h2 id="proof-dialog-title" className="proof-lightbox__title">
-              {proof.organization} — {proof.title}
+              {proof.organization} - {proof.title}
             </h2>
           </div>
         </div>
@@ -95,7 +95,7 @@ export default function ProofLightboxModal({
         <div className="proof-lightbox__frame">
           <img
             src={proof.image}
-            alt={`${proof.organization} — ${proof.title}`}
+            alt={`${proof.organization} - ${proof.title}`}
           />
         </div>
 

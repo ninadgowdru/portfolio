@@ -14,7 +14,7 @@ const openSourceItems = [
     id: 'graphql-exploiter',
     repoKey: 'graphql',
     target: 'ninadgowdru/graphql',
-    title: 'GraphQL Exploiter — 4-phase automated GraphQL scanner + D3.js force-directed schema visualizer',
+    title: 'GraphQL Exploiter - 4-phase automated GraphQL scanner + D3.js force-directed schema visualizer',
     badge: 'security tool',
     url: 'https://github.com/ninadgowdru/graphql'
   },

@@ -4,7 +4,7 @@ export const experiences = [
     role: "Penetration Tester",
     organization: "TTG Cyber (Through The Gate Cyber)",
     location: "Canada-based Startup (Remote)",
-    period: "Oct 2026 — Present",
+    period: "Oct 2026 - Present",
     tag: "active",
     tone: "green",
     summary: "Performing web application and API penetration testing following OWASP methodology and Top 10.",
@@ -21,7 +21,7 @@ export const experiences = [
     role: "Freelance AppSec Researcher / Bug Bounty Hunter",
     organization: "Bugcrowd",
     location: "Remote",
-    period: "2024 — Present",
+    period: "2024 - Present",
     tag: "active",
     tone: "amber",
     summary: "Identified and responsibly disclosed vulnerabilities to Microsoft, NASA, J.P. Morgan, Ferrari, Nokia, IBM, and more.",
@@ -39,7 +39,7 @@ export const experiences = [
     role: "Cybersecurity Intern",
     organization: "Prodigy InfoTech",
     location: "Bengaluru, India (Remote)",
-    period: "Nov 2024 — Dec 2024",
+    period: "Nov 2024 - Dec 2024",
     tag: "completed",
     tone: "amber",
     summary: "Automated vulnerability assessments using Python and drafted technical documentation.",
@@ -56,7 +56,7 @@ export const experiences = [
     role: "Cybersecurity Intern",
     organization: "The Red Users",
     location: "Bengaluru, India",
-    period: "Nov 2024 — Dec 2024",
+    period: "Nov 2024 - Dec 2024",
     tag: "completed",
     tone: "coral",
     summary: "Executed web security testing and reconnaissance to identify structural vulnerabilities.",
@@ -75,14 +75,14 @@ export const education = [
     degree: "B.E. Computer Science & Engineering (IoT, Cybersecurity & Blockchain)",
     institution: "Dayananda Sagar College of Engineering",
     location: "Bengaluru, Karnataka",
-    period: "2026 — 2029",
+    period: "2026 - 2029",
     details: "Specializing in cybersecurity architectures, secure IoT systems, blockchain integrity, and defensive network engineering."
   },
   {
     degree: "Diploma in Computer Science",
     institution: "SDM Polytechnic, Ujire",
     location: "Karnataka, India",
-    period: "2023 — 2026",
+    period: "2023 - 2026",
     details: "Graduated with exceptional academic standing (CGPA 9.03/10.0). Core coursework in operating systems, algorithms, computer networks, and software engineering."
   }
 ];

@@ -85,7 +85,7 @@ export const projects = [
     category: "tools",
     featured: true,
     tagline: "AI-Powered Terminal Recon & Hunting",
-    description: "AI-powered bug bounty hunting from your terminal — automated recon, 20 vulnerability classes, autonomous triage, and report generation inside Claude Code.",
+    description: "AI-powered bug bounty hunting from your terminal - automated recon, 20 vulnerability classes, autonomous triage, and report generation inside Claude Code.",
     fullDescription: "A specialized terminal agent integration designed to conduct autonomous offensive security workflows. Given a target scope, it orchestrates reconnaissance tools, categorizes attack surfaces across 20 vulnerability classes, and produces standardized bug bounty submission drafts ready for Bugcrowd and HackerOne.",
     architecture: [
       "Scope Boundary Enforcement: Ensures testing strictly adheres to defined CIDR/domain scope.",

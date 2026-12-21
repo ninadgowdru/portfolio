@@ -1,4 +1,4 @@
-# Ninad S P — Personal AppSec Portfolio
+# Ninad S P - Personal AppSec Portfolio
 
 A high-performance, minimalist terminal-aesthetic personal portfolio inspired by [it-was-you-sam.vercel.app](https://it-was-you-sam.vercel.app/), crafted specifically for **Ninad S P** (Application Security Engineer & Bug Bounty Researcher).
 
@@ -82,7 +82,7 @@ The repository includes a ready-to-use GitHub Actions workflow (`.github/workflo
 1. Push this folder to your GitHub account (`https://github.com/ninadgowdru/portfolio`).
 2. Go to [vercel.com](https://vercel.com) and click **"Add New Project"**.
 3. Import your `portfolio` repository. Vercel automatically detects Vite with `npm run build` and `dist`.
-4. Click **Deploy** — your site will be live worldwide with zero configuration.
+4. Click **Deploy** - your site will be live worldwide with zero configuration.
 
 ---
 

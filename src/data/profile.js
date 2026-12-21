@@ -54,7 +54,7 @@ export const profile = {
     footnote: "↻ updated for active security research & engineering focus"
   },
   whyHireMe: [
-    "I operate at the intersection of offensive security and defensive software engineering. Having responsibly disclosed vulnerabilities affecting NASA, Microsoft, J.P. Morgan, and Ferrari, I don't just run automated scans—I analyze structural application flaws and business logic bypasses.",
+    "I operate at the intersection of offensive security and defensive software engineering. Having responsibly disclosed vulnerabilities affecting NASA, Microsoft, J.P. Morgan, and Ferrari, I don't just run automated scan -  analyze structural application flaws and business logic bypasses.",
     "I learn fast, automate repetitive tasks with Python and custom tooling, and deliver clear proof-of-concept reports that engineering teams can immediately triage and patch. My goal is simple: uncover structural risks before malicious actors do, and build automated defenses that keep systems resilient.",
     "I also care deeply about the next frontier: AI security. With systems like CortexShield and ZoroWAF, I design detection pipelines that safeguard generative models, RAG systems, and modern APIs against emerging threat vectors."
   ]

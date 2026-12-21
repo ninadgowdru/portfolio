@@ -36,7 +36,7 @@ const AVAILABLE_CMDS = [
 
 export default function TerminalShellModal({ isOpen, onClose, onNavigate, onShowToast }) {
   const [lines, setLines] = useState([
-    { type: 'system', text: 'NinadOS AppSec Shell v2.7 — type "help" or click a command below.' }
+    { type: 'system', text: 'NinadOS AppSec Shell v2.7 - type "help" or click a command below.' }
   ]);
   const [input, setInput] = useState('');
   const [history, setHistory] = useState([]);
@@ -96,23 +96,23 @@ export default function TerminalShellModal({ isOpen, onClose, onNavigate, onShow
     if (cmd === 'help') {
       appendOutput(trimmed, [
         { type: 'accent', text: 'Available Commands:' },
-        '  whoami            — bio, role (TTG Cyber & Bugcrowd), contact',
-        '  neofetch          — AppSec system profile & metrics summary',
-        '  ls proofs         — list verified Hall of Fame & bounty proofs',
-        '  ls projects       — list offensive/defensive security tools',
-        '  cat experience    — current & past security engagements',
-        '  cat goals         — 2027 cybersecurity & GSoC/LFX targets',
-        '  cat skills        — offensive, AI defense & cloud stack',
-        '  cat nasa | readme — inspect highlighted disclosure details',
-        '  open <target>     — jump to home|projects|bugbounty|goals|blog|gears|resume|github',
-        '  clear / exit      — clear screen or close shell'
+        '  whoami            - bio, role (TTG Cyber & Bugcrowd), contact',
+        '  neofetch          - AppSec system profile & metrics summary',
+        '  ls proofs         - list verified Hall of Fame & bounty proofs',
+        '  ls projects       - list offensive/defensive security tools',
+        '  cat experience    - current & past security engagements',
+        '  cat goals         - 2027 cybersecurity & GSoC/LFX targets',
+        '  cat skills        - offensive, AI defense & cloud stack',
+        '  cat nasa | readme - inspect highlighted disclosure details',
+        '  open <target>     - jump to home|projects|bugbounty|goals|blog|gears|resume|github',
+        '  clear / exit      - clear screen or close shell'
       ]);
       return;
     }
 
     if (cmd === 'whoami') {
       appendOutput(trimmed, [
-        { type: 'accent', text: `${profile.displayName} — ${profile.title}` },
+        { type: 'accent', text: `${profile.displayName} - ${profile.title}` },
         `Role: Penetration Tester @ TTG Cyber · Bug Bounty Researcher`,
         `Base: ${profile.location}`,
         `Mail: ${profile.email}  |  GitHub: @ninadgowdru`,
@@ -145,14 +145,14 @@ export default function TerminalShellModal({ isOpen, onClose, onNavigate, onShow
       if (arg === 'proofs' || arg === 'proof') {
         appendOutput(trimmed, [
           { type: 'accent', text: `Verified Disclosures (${bugBountyProofs.length} proofs):` },
-          ...bugBountyProofs.map((p) => `  [${p.badge}] ${p.organization} — ${p.title}`)
+          ...bugBountyProofs.map((p) => `  [${p.badge}] ${p.organization} - ${p.title}`)
         ]);
         return;
       }
       if (arg === 'projects' || arg === 'repos') {
         appendOutput(trimmed, [
           { type: 'accent', text: `Security Projects (${projects.length}):` },
-          ...projects.map((p) => `  * ${p.name} — ${p.tagline} (${p.tech.slice(0, 3).join(', ')})`)
+          ...projects.map((p) => `  * ${p.name} - ${p.tagline} (${p.tech.slice(0, 3).join(', ')})`)
         ]);
         return;
       }
@@ -161,7 +161,7 @@ export default function TerminalShellModal({ isOpen, onClose, onNavigate, onShow
     if (cmd === 'cat') {
       if (arg === 'nasa') {
         appendOutput(trimmed, [
-          { type: 'accent', text: 'NASA — Official VDP Letter of Recognition (Dec 17, 2025)' },
+          { type: 'accent', text: 'NASA - Official VDP Letter of Recognition (Dec 17, 2025)' },
           'Signed by Acting SAISO Tamiko Fletcher (Mary W. Jackson NASA Headquarters).',
           'Recognized for discovering & responsibly disclosing a valid vulnerability under NASA VDP.'
         ]);
@@ -169,7 +169,7 @@ export default function TerminalShellModal({ isOpen, onClose, onNavigate, onShow
       }
       if (arg === 'readme') {
         appendOutput(trimmed, [
-          { type: 'accent', text: 'ReadMe — Critical 2FA Bypass ($3,000 Bounty)' },
+          { type: 'accent', text: 'ReadMe - Critical 2FA Bypass ($3,000 Bounty)' },
           'Assessed as Critical severity with full video PoC (2FA_BYPASS).'
         ]);
         return;

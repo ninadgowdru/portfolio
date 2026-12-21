@@ -74,7 +74,7 @@ During bug bounty research across Fortune 500 portals, IDORs represent some of t
 
 Finding a critical bug is only half the battle. How you report it, triage it, and verify the remediation defines your reputation as an ethical security researcher.
 
-Having responsibly disclosed vulnerabilities to over 20 global organizations—including NASA, Microsoft, J.P. Morgan, Nokia, IBM, and Ferrari—I've developed a standardized workflow that ensures quick triage and respectful collaboration with security teams.
+Having responsibly disclosed vulnerabilities to over 20 global organization - ncluding NASA, Microsoft, J.P. Morgan, Nokia, IBM, and Ferrar - 've developed a standardized workflow that ensures quick triage and respectful collaboration with security teams.
 
 ### 1. Scope is Sacred
 
@@ -93,7 +93,7 @@ Security triage teams receive hundreds of automated junk reports every day. To s
 
 ### The Long Game
 
-Responsible disclosure is built on mutual respect. When engineering teams see that you respect their time and help them secure their infrastructure, they welcome your contributions—leading to official Letters of Recognition and Hall of Fame inductions.
+Responsible disclosure is built on mutual respect. When engineering teams see that you respect their time and help them secure their infrastructure, they welcome your contribution - eading to official Letters of Recognition and Hall of Fame inductions.
     `
   },
   {

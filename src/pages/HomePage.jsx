@@ -109,7 +109,7 @@ export default function HomePage({ onNavigate, onShowToast, onOpenCli }) {
             >
               {profile.currentlyBuilding.name}
             </a>{' '}
-            — {profile.currentlyBuilding.description}
+            - {profile.currentlyBuilding.description}
           </p>
 
           <ul className="tech-tags" aria-label="Primary security technologies">
@@ -213,7 +213,7 @@ export default function HomePage({ onNavigate, onShowToast, onOpenCli }) {
               <span>$</span> cat goals-2027.todo
             </p>
             <p className="goals-teaser__sub">
-              {goals2027.length} targets across 4 tracks — GSoC 2027 · LFX 2027 · 5 CTF Wins · OSCP / BSCP / CKS · 50+ HoFs
+              {goals2027.length} targets across 4 tracks - GSoC 2027 · LFX 2027 · 5 CTF Wins · OSCP / BSCP / CKS · 50+ HoFs
             </p>
           </div>
           <button

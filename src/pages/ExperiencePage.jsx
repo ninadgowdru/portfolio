@@ -130,7 +130,7 @@ export default function ExperiencePage({ onNavigate }) {
                 </span>
 
                 <span style={{ fontSize: 12, color: 'var(--term-muted)', marginRight: 12 }}>
-                  2023 — 2029
+                  2023 - 2029
                 </span>
 
                 <ChevronDown
