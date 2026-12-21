@@ -76,17 +76,11 @@ export default function CommandPaletteModal({
     },
     {
       id: 'goals-2027',
-      label: 'goto goals 2027',
+      label: 'goto 2027 goals',
       shortcut: '7',
-      description: 'Jump to interactive 2027 goals & milestone tracker',
+      description: 'Open dedicated 2027 cybersecurity goals & tracker page',
       icon: <ShieldAlert size={14} />,
-      action: () => {
-        onNavigate('home');
-        setTimeout(() => {
-          const el = document.getElementById('goals-2027');
-          if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }, 150);
-      }
+      action: () => onNavigate('goals')
     },
     {
       id: 'resume',

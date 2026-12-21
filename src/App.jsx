@@ -7,6 +7,7 @@ import BugBountyPage from './pages/BugBountyPage';
 import ExperiencePage from './pages/ExperiencePage';
 import BlogPage from './pages/BlogPage';
 import GearsPage from './pages/GearsPage';
+import Goals2027Page from './pages/Goals2027Page';
 import CommandPaletteModal from './components/CommandPaletteModal';
 import { terminalAudio } from './utils/audio';
 
@@ -17,17 +18,17 @@ export default function App() {
 
   useEffect(() => {
     const syncRouteFromUrl = () => {
-      // Check hash first (e.g., #projects, #bugbounty, #experience)
+      // Check hash first (e.g., #projects, #bugbounty, #goals, #experience)
       const hash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
-      if (['projects', 'bugbounty', 'experience', 'blog', 'gears'].includes(hash)) {
+      if (['projects', 'bugbounty', 'experience', 'blog', 'gears', 'goals'].includes(hash)) {
         setRoute(hash);
         return;
       }
 
-      // Check pathname (e.g. /projects or /portfolio/bugbounty)
+      // Check pathname (e.g. /projects or /portfolio/goals)
       const segments = window.location.pathname.split('/').filter(Boolean);
       const last = segments[segments.length - 1]?.toLowerCase();
-      if (['projects', 'bugbounty', 'experience', 'blog', 'gears'].includes(last)) {
+      if (['projects', 'bugbounty', 'experience', 'blog', 'gears', 'goals'].includes(last)) {
         setRoute(last);
       } else {
         setRoute('home');
@@ -104,11 +105,7 @@ export default function App() {
       } else if (e.key === '6') {
         navigateTo('bugbounty');
       } else if (e.key === '7') {
-        navigateTo('home');
-        setTimeout(() => {
-          const el = document.getElementById('goals-2027');
-          if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }, 150);
+        navigateTo('goals');
       } else if (e.key === 't') {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
@@ -141,6 +138,7 @@ export default function App() {
       {route === 'experience' && <ExperiencePage onNavigate={navigateTo} />}
       {route === 'blog' && <BlogPage onNavigate={navigateTo} />}
       {route === 'gears' && <GearsPage onNavigate={navigateTo} />}
+      {route === 'goals' && <Goals2027Page onNavigate={navigateTo} />}
 
       {/* Persistent Footer */}
       <Footer

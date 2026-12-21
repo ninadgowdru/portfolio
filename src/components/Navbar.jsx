@@ -7,7 +7,8 @@ export default function Navbar({ currentRoute, onNavigate, onOpenCommandPalette 
     { id: 'projects', label: 'projects', path: '/projects' },
     { id: 'bugbounty', label: 'bug bounty', path: '/bugbounty' },
     { id: 'blog', label: 'blog', path: '/blog' },
-    { id: 'gears', label: 'gears', path: '/gears' }
+    { id: 'gears', label: 'gears', path: '/gears' },
+    { id: 'goals', label: '2027 goals', path: '/goals' }
   ];
 
   const handleNavClick = (id) => {

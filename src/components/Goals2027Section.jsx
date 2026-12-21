@@ -16,7 +16,7 @@ function buildInitialState() {
   return initial;
 }
 
-export default function Goals2027Section() {
+export default function Goals2027Section({ standalone = false }) {
   const [filter, setFilter] = useState('all');
   const [tracker, setTracker] = useState(() => {
     const defaults = buildInitialState();
@@ -137,11 +137,21 @@ export default function Goals2027Section() {
   };
 
   return (
-    <section className="terminal-section" id="goals-2027" aria-labelledby="goals-2027-title">
+    <section
+      className={standalone ? 'goals-standalone' : 'terminal-section'}
+      id="goals-2027"
+      aria-labelledby="goals-2027-title"
+    >
       <div className="contribution-list__heading" style={{ marginBottom: 14 }}>
-        <p className="command-title" id="goals-2027-title" style={{ margin: 0 }}>
-          <span>$</span> cat goals-2027.todo
-        </p>
+        {!standalone ? (
+          <p className="command-title" id="goals-2027-title" style={{ margin: 0 }}>
+            <span>$</span> cat goals-2027.todo
+          </p>
+        ) : (
+          <span id="goals-2027-title" className="route-toolbar__meta" style={{ fontSize: 11 }}>
+            ## filter by track
+          </span>
+        )}
 
         <div className="terminal-tabs" role="group" aria-label="Filter 2027 goals">
           {goalSections2027.map((tab, idx) => {

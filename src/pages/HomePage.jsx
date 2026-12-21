@@ -18,7 +18,6 @@ import ExperienceSection from '../components/ExperienceSection';
 import HomeProjectsSection from '../components/HomeProjectsSection';
 import BugBountySection from '../components/BugBountySection';
 import ContributionsSection from '../components/ContributionsSection';
-import Goals2027Section from '../components/Goals2027Section';
 import WhyHireMeSection from '../components/WhyHireMeSection';
 import HireTerminalForm from '../components/HireTerminalForm';
 import { profile } from '../data/profile';
@@ -199,8 +198,26 @@ export default function HomePage({ onNavigate, onShowToast }) {
         onNavigateToExperience={() => onNavigate('experience')}
       />
 
-      {/* $ cat goals-2027.todo */}
-      <Goals2027Section />
+      {/* Compact link to dedicated /goals route */}
+      <section className="terminal-section" aria-labelledby="goals-teaser-title">
+        <div className="goals-teaser">
+          <div>
+            <p className="command-title" id="goals-teaser-title" style={{ margin: '0 0 6px' }}>
+              <span>$</span> cat goals-2027.todo
+            </p>
+            <p className="goals-teaser__sub">
+              10 targets across 4 tracks — GSoC 2027 · LFX 2027 · 5 CTF Wins · OSCP / BSCP / CKS · 50+ HoFs
+            </p>
+          </div>
+          <button
+            type="button"
+            className="goals-teaser__btn"
+            onClick={() => onNavigate('goals')}
+          >
+            open 2027 roadmap tracker →
+          </button>
+        </div>
+      </section>
 
       {/* $ cat why-hire-me.md */}
       <WhyHireMeSection />
