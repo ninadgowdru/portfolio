@@ -166,7 +166,7 @@
 /* Bug Bounty Proofs Grid & Lightbox */
 .proof-stats-bar {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border: 1px solid var(--term-line);
   background: var(--term-surface);
 }
@@ -393,15 +393,13 @@
     min-height: 270px;
   }
   .proof-stats-bar {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
   .proof-stats-bar > div {
+    border-right: 0;
     border-bottom: 1px solid var(--term-line-soft);
   }
-  .proof-stats-bar > div:nth-child(2n) {
-    border-right: 0;
-  }
-  .proof-stats-bar > div:nth-last-child(-n+2) {
+  .proof-stats-bar > div:last-child {
     border-bottom: 0;
   }
   .proof-meta-date {

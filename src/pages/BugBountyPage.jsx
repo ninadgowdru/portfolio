@@ -27,7 +27,7 @@ export default function BugBountyPage() {
 
   const countAll = bugBountyProofs.length;
   const countHof = bugBountyProofs.filter((p) => p.category === 'hall-of-fame').length;
-  const countRecognitions = bugBountyProofs.filter((p) => p.category === 'recognitions').length;
+  const countBounties = bugBountyProofs.filter((p) => p.category === 'bounties').length;
   const countCerts = bugBountyProofs.filter((p) => p.category === 'certificates').length;
   const countAdvisories = bugBountyProofs.filter((p) => p.category === 'advisories').length;
 
@@ -44,10 +44,6 @@ export default function BugBountyPage() {
         <div>
           <strong>{countAll}</strong>
           <span>verified proofs</span>
-        </div>
-        <div>
-          <strong>Critical · High</strong>
-          <span>triaged findings</span>
         </div>
         <div>
           <strong>NASA · MSRC</strong>
@@ -91,13 +87,13 @@ export default function BugBountyPage() {
           <span>
             <button
               type="button"
-              aria-pressed={filter === 'recognitions'}
+              aria-pressed={filter === 'bounties'}
               onClick={() => {
                 terminalAudio.playClick();
-                setFilter('recognitions');
+                setFilter('bounties');
               }}
             >
-              recognitions &amp; swag {countRecognitions}
+              bounties &amp; swag {countBounties}
             </button>
             <i>/</i>
           </span>
@@ -156,7 +152,7 @@ export default function BugBountyPage() {
           type="text"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
-          placeholder="filter by company, severity, or bug class (e.g. NASA, ReadMe, Microsoft, SSRF, Paytm)..."
+          placeholder="filter by company, bounty, or bug class (e.g. NASA, ReadMe, Microsoft, SSRF, Paytm)..."
           style={{
             background: 'none',
             border: 'none',
