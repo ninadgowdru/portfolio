@@ -26,15 +26,6 @@ export const goals2027 = [
     defaultStatus: 'active',
     metric: null
   },
-  {
-    id: 'oss-1k-stars',
-    section: 'open-source',
-    sectionLabel: '01 // open source & mentorships',
-    title: 'Scale CortexShield AI & Open-Source AppSec Tools to 1,000+ Stars',
-    detail: 'Grow CortexShield AI, ZoroWAF, and recon utilities into benchmarked, Docker-ready open-source tools adopted by security teams.',
-    defaultStatus: 'planned',
-    metric: { current: 0, total: 1000, step: 100, unit: 'stars' }
-  },
 
   // 2. Offensive Security, Bug Bounty & CTFs
   {
