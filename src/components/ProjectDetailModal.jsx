@@ -20,7 +20,17 @@ export default function ProjectDetailModal({ project, onClose }) {
 
   if (!project) return null;
 
-  const cloneCommand = project.githubUrl ? `git clone ${project.githubUrl}.git` : '';
+  const isRepoUrl = (() => {
+    if (!project.githubUrl) return false;
+    try {
+      const segments = new URL(project.githubUrl).pathname.split('/').filter(Boolean);
+      return segments.length >= 2;
+    } catch {
+      return false;
+    }
+  })();
+
+  const cloneCommand = isRepoUrl ? `git clone ${project.githubUrl}.git` : '';
 
   const handleCopyClone = (e) => {
     e.stopPropagation();

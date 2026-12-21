@@ -13,6 +13,7 @@ import { Mail, MessageSquareText, FileText } from 'lucide-react';
 import ParticlePortrait from '../components/ParticlePortrait';
 import RecruiterSummaryModal from '../components/RecruiterSummaryModal';
 import CodingStatusModal from '../components/CodingStatusModal';
+import ResumeModal from '../components/ResumeModal';
 import GithubActivityGrid from '../components/GithubActivityGrid';
 import ExperienceSection from '../components/ExperienceSection';
 import HomeProjectsSection from '../components/HomeProjectsSection';
@@ -156,9 +157,10 @@ export default function HomePage({ onNavigate, onShowToast, onOpenCli }) {
           <div className="profile-actions">
             <a
               href={profile.resumePdf}
-              download="Ninad_Resume.pdf"
-              target="_blank"
-              rel="noreferrer"
+              onClick={(e) => {
+                e.preventDefault();
+                setActiveModal('resume');
+              }}
             >
               <FileText size={14} /> resume
             </a>
@@ -179,6 +181,10 @@ export default function HomePage({ onNavigate, onShowToast, onOpenCli }) {
       />
       <CodingStatusModal
         isOpen={activeModal === 'coding'}
+        onClose={() => setActiveModal(null)}
+      />
+      <ResumeModal
+        isOpen={activeModal === 'resume'}
         onClose={() => setActiveModal(null)}
       />
 
